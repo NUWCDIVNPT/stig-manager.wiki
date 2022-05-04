@@ -1,1 +1,1 @@
-Welcome to the stig-manager wiki!
+STIG Manager OSS Documentation is available here: [https://stig-manager.readthedocs.io/en/latest/](https://stig-manager.readthedocs.io/en/latest/)
